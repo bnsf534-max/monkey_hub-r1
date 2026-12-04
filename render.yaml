@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: monkey-hub
+    runtime: docker
+    plan: free
+    healthCheckPath: /
+    envVars:
+      - key: NODE_ENV
+        value: production
